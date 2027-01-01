@@ -103,7 +103,7 @@
 - 成品喺 `accepted/`。三隻遊戲五個尺寸測試通過。Tommy 2027-01-01 批准。
 
 ## 第 4 批：行人過路處、拉手臂
-狀態：待做
+狀態：進行中
 類型：出圖
 要做：
 1. `art-new/see-bg-cross.png`（背景圖）：按 `refs/guide/4a-see-bg-cross.png`。香港市區行人過路處，前面係行人路同路邊石，斑馬線由前面伸去對面行人路。光線、樓宇跟 `refs/original/bg-bus.png`。唔好畫交通燈、車同字。
